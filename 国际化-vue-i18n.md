@@ -1,7 +1,7 @@
-# 1.安装插件
+## 1.安装插件
 npm i vue-i18n --save
 
-# 2.src下创建lang文件夹
+## 2.src下创建lang文件夹
      创建文件    
      1>  en.js
      2> zh.js
@@ -10,14 +10,14 @@ npm i vue-i18n --save
     index.js 实例化i18n 代码见下图
 ![lang](https://github.com/13810874921/wiki/blob/master/vue.png?raw=true)
 
-en.js/zh.js
+    en.js/zh.js
 
 ![en](https://github.com/13810874921/wiki/blob/master/en.jpg?raw=true)
 
-# 3.main.js文件内引入实例化后的i18n
+## 3.main.js文件内引入实例化后的i18n
 ![main](https://github.com/13810874921/wiki/blob/master/main.jpg?raw=true)
 
-# 某一个.vue使用
+## 某一个.vue使用
      <template>
           <div>  {{ $t("test.title") }}  </div>
           <button @click='handleSetLanguage('en')' v-if='zh'> 切换成英文 </button>
