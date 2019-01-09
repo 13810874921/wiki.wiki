@@ -10,7 +10,7 @@ npm i vue-i18n --save
     index.js 实例化i18n 代码见下图
 ![lang](http://app.yinxiang.com/shard/s66/res/22fffd10-680d-4944-90a0-676b3862f255/1547018851%281%29.png)
 en.js/zh.js
-![en](http://app.yinxiang.com/shard/s66/res/bf31748a-38c7-418b-aa41-fb4f75378acf/en.jpg)
+![en](https://github.com/13810874921/wiki/blob/master/en.jpg?raw=true)
 3.main.js文件内引入实例化后的i18n
     ![main](http://app.yinxiang.com/shard/s66/res/cb1282f1-5845-4f36-ad7a-3c538e232e49/main.jpg)
 
