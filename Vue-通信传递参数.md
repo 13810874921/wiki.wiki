@@ -12,7 +12,9 @@ export default bus;
 
 ### 父组件 在创建的时候绑定aaaa ###
 
+```js
 bus.$on("aaaa",msg=>{console.log(msg)})
+```
 
 ### 子组件 ###
 ```js
@@ -34,18 +36,25 @@ fn(item){
 
 ### params方式
 注意这里需要使用name关联
-传参数：
+- 传参数：
+```js
 this.$router.push({name:'HelloWorld',params:{name:item}})
-接收参数：
+```
+- 接收参数：
+```js
 this.$route.params.name
-http://localhost:8080/#/
+```js
+
+此时链接为：http://localhost:8080/#/
 
 ### query方式
 
-传参数：
+- 传参数：
+```js
 this.$router.push({path:'/',query:{name:item}})
-
-接收参数：
+```
+- 接收参数：
+```js
 this.$route.query.name
-
+```
 此时链接为：http://localhost:8080/#/?name=3
