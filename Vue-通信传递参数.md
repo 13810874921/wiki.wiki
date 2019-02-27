@@ -43,7 +43,7 @@ this.$router.push({name:'HelloWorld',params:{name:item}})
 - 接收参数：
 ```js
 this.$route.params.name
-```js
+```
 
 - 此时链接为：http://localhost:8080/#/
 
