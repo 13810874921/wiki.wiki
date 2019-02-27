@@ -15,19 +15,21 @@ export default bus;
 bus.$on("aaaa",msg=>{console.log(msg)})
 
 ###子组件
+```js
 fn(item){
     bus.$emit("aaaa",item)
 }
-
+```
 这样 item这个值 就从子组件传递到父组件里面去了
 
 #兄弟组件之间通信 
 页面展示
-\\
+
+```html
     <div v-for='(item,index) in 4' :key='index'>
         <div @click="dan(item)">halo</div>
     </div>
-\\
+```
 ##通过vue-router
 
 ###params方式
