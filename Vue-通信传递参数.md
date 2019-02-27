@@ -45,7 +45,7 @@ this.$router.push({name:'HelloWorld',params:{name:item}})
 this.$route.params.name
 ```js
 
-此时链接为：http://localhost:8080/#/
+- 此时链接为：http://localhost:8080/#/
 
 ### query方式
 
@@ -57,4 +57,4 @@ this.$router.push({path:'/',query:{name:item}})
 ```js
 this.$route.query.name
 ```
-此时链接为：http://localhost:8080/#/?name=3
+- 此时链接为：http://localhost:8080/#/?name=3
