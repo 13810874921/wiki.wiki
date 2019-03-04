@@ -3,7 +3,10 @@
 在所需文件内需要引入qs，axios
 
 ```
-axios.post(compsnListUrl,qs.stringify({"compId":this.$route.query.id}),{headers:{"Content-Type":"application/x-www-form-urlencoded; charset=utf-8"}}).then(res=>{
+axios.post(compsnListUrl,
+qs.stringify({"compId":this.$route.query.id}),
+{headers:{"Content-Type":"application/x-www-form-urlencoded; charset=utf-8"}})
+.then(res=>{
         console.log(res)
       })
 ```
