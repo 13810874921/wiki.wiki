@@ -8,7 +8,8 @@ const params = { a:"aaa", b:"bbb" }
  
 
 ```
-const queryString = params => Object.keys(params).map(item => item + "=" + params[item]).join("&")
+const queryString = params => 
+Object.keys(params).map(item => item + "=" + params[item]).join("&")
 ```
 
 ```
