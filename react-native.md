@@ -9,13 +9,15 @@
 - 4.Android Studio
 > 环境变量配置
 
-```
-  JAVA_HOME配置
-  JAVA_HOME指明JDK安装路径，就是刚才安装时所选择的路径D:\java\jdk1.5.0_08，此路径下包括lib，bin，jre等文件夹
+```html
+  <h3>JAVA_HOME配置</h3>
+  <ul>
+  <li>JAVA_HOME指明JDK安装路径，就是刚才安装时所选择的路径D:\java\jdk1.5.0_08，此路径下包括lib，bin，jre等文件夹</li>
   Path使得系统可以在任何路径下识别java命令，设为：%JAVA_HOME%\bin;%JAVA_HOME%\jre\bin（%JAVA_HOME%\jre\bin可不配置）
   CLASSPATH为java加载类(class or lib)路径，只有类在classpath中，java命令才能识别，设为：
 .;%JAVA_HOME%\lib\dt.jar;%JAVA_HOME%\lib\tools.jar (要加.表示当前路径)
 ，其中%JAVA_HOME%就是引用前面指定的JAVA_HOME；
+  </ul>
 ```
 
 
