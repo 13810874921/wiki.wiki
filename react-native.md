@@ -5,12 +5,12 @@
 - 1.node  注意 Node 的版本必须大于等于 10
 - 2.JDK1.8
 - 3.react-native-cli 
-> npm install -g yarn react-native-cli
+> npm install -g react-native-cli
 - 4.Android Studio
 > 环境变量配置
 
-```html
-  JAVA_HOME配置
+```
+  JAVA_HOME环境变量配置
   
   1. JAVA_HOME指明JDK安装路径，就是刚才安装时所选择的路径D:\java\jdk1.5.0_08，此路径下包括lib，bin，jre等文件夹
   2. Path使得系统可以在任何路径下识别java命令，设为：%JAVA_HOME%\bin;%JAVA_HOME%\jre\bin（%JAVA_HOME%\jre\bin可不配置）
@@ -19,9 +19,19 @@
      ，其中%JAVA_HOME%就是引用前面指定的JAVA_HOME；
   
 ```
+```
+   ANDROID_HOME环境变量配置
+   1. ANDROID_HOME安装路径，C:\Users\yanhua\AppData\Local\Android\Sdk
+   2. Path设置为：C:\Users\yanhua\AppData\Local\Android\Sdk\platform-tools
 
-
-
+```
+> 安装Android SDK
+- Tools/Android SDK Tools
+- Tools/Android SDK Platform-tools
+- Tools/Android SDK Build-tools (23.0.1)（这个必须版本严格匹配23.0.1）  ***
+- Android 6.0 (API 23)/SDK Platform (1)
+- Extras/Android Support Library
+- Extras/Android Support Repository
 
 
 
