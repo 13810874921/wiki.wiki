@@ -7,7 +7,7 @@
 - 3.react-native-cli 
 > npm install -g yarn react-native-cli
 - 4.Android Studio
-> 环境变量配置
+-- 环境变量配置
 >> JAVA_HOME配置
 >> JAVA_HOME指明JDK安装路径，就是刚才安装时所选择的路径D:\java\jdk1.5.0_08，此路径下包括lib，bin，jre等文件夹
 >> Path使得系统可以在任何路径下识别java命令，设为：%JAVA_HOME%\bin;%JAVA_HOME%\jre\bin（%JAVA_HOME%\jre\bin可不配置）
