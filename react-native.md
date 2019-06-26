@@ -5,9 +5,12 @@
 - 1.node  注意 Node 的版本必须大于等于 10
 - 2.JDK1.8
 - 3.react-native-cli 
-> npm install -g react-native-cli
+```
+   npm install -g react-native-cli
+
+```
 - 4.Android Studio
-> 环境变量配置
+### 环境变量配置
 
 ```
   JAVA_HOME环境变量配置
@@ -25,7 +28,7 @@
    2. Path设置为：C:\Users\yanhua\AppData\Local\Android\Sdk\platform-tools
 
 ```
-> 安装Android SDK
+### 安装Android SDK
 - Tools/Android SDK Tools
 - Tools/Android SDK Platform-tools
 - Tools/Android SDK Build-tools (23.0.1)（这个必须版本严格匹配23.0.1）  ***
@@ -33,7 +36,33 @@
 - Extras/Android Support Library
 - Extras/Android Support Repository
 
+### 创建项目
+```
+   react-native init AwesomeProject
+```
 
+### 使用Android真机
+```
+   https://reactnative.cn/docs/running-on-device/
+```
+
+### 运行package
+```
+react-native start
+```
+> 查看打包后的版本： http://localhost:8081/index.bundle?platform=android
+
+### 使用Android模拟器
+
+> AVD Manager
+> Create Virtual Device
+
+### 运行
+- 保持package开启
+- 执行 
+```
+   react-native run-android
+```
 
 
 ## 参考资源
