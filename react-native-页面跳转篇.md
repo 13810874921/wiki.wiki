@@ -37,7 +37,7 @@
    import { createStackNavigator, createAppContainer } from "react-navigation";
 ```
 > 创建堆栈导航器
-```
+```js
 import { createStackNavigator,createAppContainer } from 'react-navigation';
 import MainSreen from './pages/MainSreen';
 import DetailScreen from './pages/DetailScreen';
@@ -56,7 +56,7 @@ export default createAppContainer(RootStack);
 ```
 - index.js
 > 引入
-```
+```js
    import RootStack from './router';
    export default class App extends React.Component {
      render(){
@@ -71,12 +71,12 @@ export default createAppContainer(RootStack);
 - ./pages/page.js
 > mainScreen.js
 >> 传入参数方式： 
-```
+```js
 this.props.navigation.push('Details',{
      text:"我来也……"
 })
 ```
-```
+```js
 import React,{Component} from 'react';
 import {Button} from 'react-native';
 export default class MainContainer extends Component {
@@ -97,10 +97,10 @@ export default class MainContainer extends Component {
 
 > DetailScreen.js
 >> 接受参数方式：
-```
+```js
 this.props.navigation.state.params;
 ```
-```
+```js
 import React,{Component} from 'react';
 import {View,Text} from 'react-native';
 export default class DetailContainer extends Component{
@@ -117,9 +117,6 @@ export default class DetailContainer extends Component{
 ```
 
 
-
-
-
-
 ## 参考资料
-- https://reactnavigation.org/docs/en/hello-react-navigation.html
+- 插件安装：https://reactnavigation.org/docs/en/hello-react-navigation.html
+- 整体配置：https://blog.csdn.net/yang1599670483/article/details/83796096
