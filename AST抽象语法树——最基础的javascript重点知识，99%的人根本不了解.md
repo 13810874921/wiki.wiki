@@ -9,3 +9,5 @@ Javascript就像一台精妙运作的机器，我们可以用它来完成一切�
 AST在日常业务中也许很难涉及到，但当你不止于想做一个工程师，而想做工程师的工程师，写出vue、react之类的大型框架，或类似webpack、vue-cli前端自动化的工具，或者有批量修改源码的工程需求，那你必须懂得AST。AST的能力十分强大，且能帮你真正吃透javascript的语言精髓。
 
 事实上，在javascript世界中，你可以认为抽象语法树(AST)是最底层。 再往下，就是关于转换和编译的“黑魔法”领域了。
+
+![Babel的运行原理](https://user-gold-cdn.xitu.io/2019/1/14/1684a0e6de6509d6?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
