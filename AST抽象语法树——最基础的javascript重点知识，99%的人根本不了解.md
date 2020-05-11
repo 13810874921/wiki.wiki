@@ -1,4 +1,5 @@
-[https://segmentfault.com/a/1190000016231512](https://segmentfault.com/a/1190000016231512)
+[https://segmentfault.com/a/1190000016231512](https://segmentfault.com/a/1190000016231512) 
+#
 抽象语法树（AST），是一个非常基础而重要的知识点，但国内的文档却几乎一片空白。
 本文将带大家从底层了解AST,并且通过发布一个小型前端工具，来带大家了解AST的强大功能
 
