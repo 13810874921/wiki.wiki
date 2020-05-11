@@ -10,4 +10,4 @@ AST在日常业务中也许很难涉及到，但当你不止于想做一个工�
 
 事实上，在javascript世界中，你可以认为抽象语法树(AST)是最底层。 再往下，就是关于转换和编译的“黑魔法”领域了。
 
-![Babel的运行原理](https://user-gold-cdn.xitu.io/2019/1/14/1684a0e6de6509d6?imageView2/0/w/1280/h/960/format/webp/ignore-error/1)
+![Babel的运行原理](https://github.com/13810874921/wiki/blob/master/Babel%E8%BF%90%E8%A1%8C%E5%8E%9F%E7%90%86.jpg)
